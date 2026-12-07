@@ -1,0 +1,13 @@
+# Données lourdes
+*.csv
+Projet/data/*.csv
+SA/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+.gemini/
